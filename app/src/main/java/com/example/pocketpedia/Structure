@@ -1,0 +1,47 @@
+com.example.pocketpedia/
+│
+├── data/
+│   ├── model/
+│   │   ├── TriviaResponseDto.kt        // data class for API responses
+│   │   └── CategoryDto.kt              // data class for categories
+│   │
+│   ├── remote/
+│   │   ├── PocketPediaApi.kt           // Retrofit API interface
+│   │   └── RetrofitClient.kt           // object singleton for OkHttp & Retrofit setup
+│   │
+│   └── repository/
+│       └── TriviaRepository.kt         // Repository fetching data and returning models directly to ViewModel
+│
+├── model/                              // Your requested Kotlin classes
+│   ├── Difficulty.kt                   // enum class (E.g., EASY, MEDIUM, HARD)
+│   └── TriviaCategory.kt               // sealed class / enum class for categories
+│
+├── ui/
+│   ├── components/
+│   │   ├── ErrorView.kt                // Reusable Jetpack Compose component
+│   │   └── LoadingSpinner.kt           // Reusable Jetpack Compose component
+│   │
+│   ├── screens/
+│   │   ├── detail/
+│   │   │   ├── DetailScreen.kt         // Jetpack Compose screen
+│   │   │   └── DetailViewModel.kt      // ViewModel managing state for detail screen
+│   │   │
+│   │   └── home/
+│   │       ├── HomeScreen.kt           // Jetpack Compose screen
+│   │       └── HomeViewModel.kt        // ViewModel managing state for home screen
+│   │
+│   ├── state/
+│   │   └── UiState.kt                  // sealed interface / sealed class for UI states
+│   │
+│   └── theme/
+│       ├── Color.kt
+│       ├── Shape.kt
+│       ├── Theme.kt
+│       └── Type.kt
+│
+├── utils/
+│   ├── Constants.kt                    // object for endpoints and base URLs
+│   └── Extensions.kt                   // Kotlin extension functions
+│
+├── MainActivity.kt                     // App entry point with NavHost & Compose setup
+└── PocketPediaApp.kt                   // Application class (optional)
