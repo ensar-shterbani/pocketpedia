@@ -1,6 +1,7 @@
 package com.example.pocketpedia.data.remote
 
 import com.example.pocketpedia.data.model.TriviaResponseDto
+import com.example.pocketpedia.model.Difficulty
 import retrofit2.http.GET
 import retrofit2.http.Query
 
